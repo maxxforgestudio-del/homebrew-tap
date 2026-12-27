@@ -1,6 +1,6 @@
 cask "aries-dynamic-island" do
-  version "3.0.0"
-  sha256 "4c57fc4900bfef35fb3aec595647cf119a9a7c523fa26095fc259bb92cdc951f"
+  version "3.1.0"
+  sha256 "1ec495a37df7139e9b3676ab7cd52832048a247dc0c05f78441390535bd1ae06"
 
   url "https://github.com/maxxforgestudio-del/aries-dynamic-island/releases/download/v#{version}/Aries-Dynamic-Island-#{version}.zip"
   name "Aries Dynamic Island"
