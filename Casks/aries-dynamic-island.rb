@@ -1,6 +1,6 @@
 cask "aries-dynamic-island" do
-  version "2.1.1"
-  sha256 "5c78eb04a043d52df44e2bf5d84c542a639fe473ea12eb741bdcc8966304fb26"
+  version "3.0.0"
+  sha256 "4c57fc4900bfef35fb3aec595647cf119a9a7c523fa26095fc259bb92cdc951f"
 
   url "https://github.com/maxxforgestudio-del/aries-dynamic-island/releases/download/v#{version}/Aries-Dynamic-Island-#{version}.zip"
   name "Aries Dynamic Island"
@@ -20,6 +20,7 @@ cask "aries-dynamic-island" do
 
   zap trash: [
     "~/Library/Application Support/Aries Dynamic Island",
+    "~/Library/Application Support/Aries Dynamic Island Models",
     "~/Library/Preferences/app.aries.dynamicisland.plist",
   ]
 
